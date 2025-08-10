@@ -1,0 +1,12 @@
+input {
+    width: 100%;
+    text-align: center;
+}
+
+.kg-button {
+    width: 80px;
+}
+
+.row {
+    margin: 20px;
+}
